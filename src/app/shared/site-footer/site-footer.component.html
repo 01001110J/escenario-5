@@ -1,0 +1,86 @@
+<ng-container [ngSwitch]="variant">
+  <footer *ngSwitchCase="'home'" class="w-full py-16 px-6 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white text-xs font-bold">EC</span>
+            <h4 class="font-headline text-lg font-bold text-slate-900">EdTech Curator</h4>
+          </div>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Curamos tecnologa educativa con foco en impacto real y medible para instituciones de todos los tamaos.
+          </p>
+        </div>
+        <div>
+          <h5 class="font-bold text-slate-800 mb-4 text-sm uppercase tracking-widest">Navegación</h5>
+          <ul class="space-y-2 text-slate-500 text-sm">
+            <li>Inicio</li>
+            <li>Catálogo</li>
+            <li>Favoritos</li>
+            <li>Contacto</li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold text-slate-800 mb-4 text-sm uppercase tracking-widest">Recursos</h5>
+          <ul class="space-y-2 text-slate-500 text-sm">
+            <li>Guías de implementación</li>
+            <li>Historias de impacto</li>
+            <li>Soporte</li>
+            <li>Newsletter</li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold text-slate-800 mb-4 text-sm uppercase tracking-widest">Contacto</h5>
+          <ul class="space-y-2 text-slate-500 text-sm">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> hola@edtechcurator.com</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">call</span> +34 900 123 456</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-slate-400 text-[13px]">2026 EdTech Curator. Diseñando el futuro de la educación.</p>
+        <div class="flex gap-6">
+          <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+          <a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <footer *ngSwitchCase="'favorites'" class="w-full py-12 px-8 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row justify-between items-center gap-6">
+      <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-10">
+        <span class="font-manrope font-bold text-slate-900 text-lg">EdTech Curator</span>
+        <div class="flex flex-wrap gap-6 font-inter text-sm leading-relaxed">
+          <a class="text-slate-500 hover:underline decoration-2 underline-offset-4 transition-opacity duration-300 hover:opacity-80" href="#">Privacidad</a>
+          <a class="text-slate-500 hover:underline decoration-2 underline-offset-4 transition-opacity duration-300 hover:opacity-80" href="#">Términos</a>
+          <a class="text-slate-500 hover:underline decoration-2 underline-offset-4 transition-opacity duration-300 hover:opacity-80" href="#">Soporte</a>
+          <a class="text-slate-500 hover:underline decoration-2 underline-offset-4 transition-opacity duration-300 hover:opacity-80" href="#">Newsletter</a>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="flex -space-x-2">
+          <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200"></div>
+          <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300"></div>
+          <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-400"></div>
+        </div>
+        <span class="text-xs font-medium text-slate-600">+2.5k Curadores</span>
+      </div>
+    </div>
+  </footer>
+
+  <footer *ngSwitchDefault class="w-full mt-24 py-12 px-8 bg-slate-50 border-t border-slate-100">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between max-w-7xl mx-auto items-center">
+      <div class="mb-6 lg:mb-0">
+        <span class="font-manrope font-bold text-slate-900 text-lg">EdTech Curator</span>
+        <p class="font-inter text-sm leading-relaxed text-slate-500 mt-2">2026 EdTech Curator. The Digital Curator Philosophy.</p>
+      </div>
+      <div class="flex flex-wrap gap-8 font-inter text-sm leading-relaxed">
+        <a class="text-slate-500 hover:underline decoration-2 underline-offset-4 transition-opacity duration-300 hover:opacity-80" href="#">Privacidad</a>
+        <a class="text-slate-500 hover:underline decoration-2 underline-offset-4 transition-opacity duration-300 hover:opacity-80" href="#">Términos</a>
+        <a class="text-slate-500 hover:underline decoration-2 underline-offset-4 transition-opacity duration-300 hover:opacity-80" href="#">Soporte</a>
+        <a class="text-slate-500 hover:underline decoration-2 underline-offset-4 transition-opacity duration-300 hover:opacity-80" href="#">Newsletter</a>
+      </div>
+    </div>
+  </footer>
+</ng-container>

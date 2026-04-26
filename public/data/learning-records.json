@@ -1,0 +1,116 @@
+[
+  {
+    "id": "lms-adaptive-learning",
+    "title": "LMS Adaptive Learning",
+    "category": "LMS y Gestion",
+    "shortDescription": "Personaliza rutas de aprendizaje en funcion del progreso de cada estudiante.",
+    "longDescription": "Plataforma integral para instituciones que quieren escalar aprendizaje personalizado. Incluye seguimiento por objetivos, recomendaciones basadas en rendimiento y automatizaciones para docentes.",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.9,
+    "reviews": 128,
+    "priceUsd": 1250,
+    "duration": "12 semanas",
+    "level": "Intermedio",
+    "features": [
+      "Dashboard academico en tiempo real",
+      "Rutas adaptativas por nivel",
+      "Reportes automatizados para docentes",
+      "Integracion con evaluaciones existentes"
+    ]
+  },
+  {
+    "id": "vr-science-lab",
+    "title": "VR Science Lab",
+    "category": "Inmersion Digital",
+    "shortDescription": "Laboratorios de ciencias en realidad virtual para clases activas.",
+    "longDescription": "Programa inmersivo para experimentar conceptos de fisica, quimica y biologia en escenarios virtuales. Diseñado para elevar participacion y comprension conceptual.",
+    "image": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.8,
+    "reviews": 94,
+    "priceUsd": 980,
+    "duration": "8 semanas",
+    "level": "Inicial",
+    "features": [
+      "Experimentos guiados en VR",
+      "Modo colaborativo por equipos",
+      "Biblioteca de practicas por asignatura",
+      "Metricas de participacion"
+    ]
+  },
+  {
+    "id": "edtech-analytics-pro",
+    "title": "EdTech Analytics Pro",
+    "category": "Data y Analytics",
+    "shortDescription": "Analitica centralizada para detectar riesgos academicos temprano.",
+    "longDescription": "Solucion de analitica educativa con alertas tempranas, segmentacion de cohortes y tableros ejecutivos para equipos de direccion academica.",
+    "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80",
+    "rating": 5.0,
+    "reviews": 210,
+    "priceUsd": 1500,
+    "duration": "10 semanas",
+    "level": "Avanzado",
+    "features": [
+      "Alertas predictivas",
+      "Tableros para coordinacion academica",
+      "Comparativas historicas",
+      "Exportacion de reportes"
+    ]
+  },
+  {
+    "id": "curator-ai-assistant",
+    "title": "CuratorAI Assistant",
+    "category": "Inteligencia Artificial",
+    "shortDescription": "Asistente para crear rubricas, feedback y planes de clase.",
+    "longDescription": "Asistente impulsado por IA para acelerar tareas docentes: crea rubricas, genera retroalimentacion y adapta secuencias didacticas por contexto.",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.7,
+    "reviews": 76,
+    "priceUsd": 720,
+    "duration": "6 semanas",
+    "level": "Intermedio",
+    "features": [
+      "Generador de rubricas",
+      "Banco de prompts pedagogicos",
+      "Feedback personalizado",
+      "Plantillas reutilizables"
+    ]
+  },
+  {
+    "id": "instructional-design-ai",
+    "title": "Instructional Design for AI",
+    "category": "Workshops",
+    "shortDescription": "Taller practico para diseñar experiencias educativas con IA.",
+    "longDescription": "Bootcamp orientado a docentes y diseñadores instruccionales para prototipar experiencias de aprendizaje asistidas por IA, desde objetivos hasta evaluacion.",
+    "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.6,
+    "reviews": 58,
+    "priceUsd": 640,
+    "duration": "4 semanas",
+    "level": "Inicial",
+    "features": [
+      "Marco de diseño instruccional",
+      "Casos de uso reales",
+      "Checklist de implementacion",
+      "Sesion de mentoria"
+    ]
+  },
+  {
+    "id": "innovation-leadership-edtech",
+    "title": "Innovation Leadership EdTech",
+    "category": "Leadership",
+    "shortDescription": "Programa ejecutivo para liderar transformacion digital educativa.",
+    "longDescription": "Programa para directivos y coordinadores que lideran adopcion tecnologica en instituciones educativas. Enfocado en estrategia, adopcion y medicion de impacto.",
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.9,
+    "reviews": 133,
+    "priceUsd": 1320,
+    "duration": "9 semanas",
+    "level": "Avanzado",
+    "features": [
+      "Roadmap de transformacion",
+      "Gestion del cambio",
+      "Indicadores de impacto",
+      "Comunidad de liderazgo"
+    ]
+  }
+]

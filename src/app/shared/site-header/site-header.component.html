@@ -1,0 +1,35 @@
+<header
+  class="fixed top-4 left-1/2 -translate-x-1/2 w-[95%] max-w-7xl rounded-full px-6 py-3 z-50 bg-white/80 backdrop-blur-xl shadow-[0px_20px_40px_rgba(25,28,29,0.04)] flex justify-between items-center border border-white/20"
+>
+  <a
+    class="text-xl font-bold tracking-tighter text-slate-900 font-manrope flex items-center gap-2"
+    routerLink="/"
+  >
+    <span class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white text-xs">EC</span>
+    EdTech Curator
+  </a>
+
+  <nav class="hidden md:flex items-center gap-8 font-manrope text-sm tracking-tight">
+    <a
+      class="text-slate-600 hover:text-slate-900 transition-colors"
+      routerLink="/"
+      routerLinkActive="text-primary font-bold"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >Inicio</a>
+    <a
+      class="text-slate-600 hover:text-slate-900 transition-colors"
+      routerLink="/service"
+      routerLinkActive="text-primary font-bold"
+    >Catalogo</a>
+    <a
+      class="text-slate-600 hover:text-slate-900 transition-colors"
+      routerLink="/favorites"
+      routerLinkActive="text-primary font-bold"
+    >Favoritos</a>
+    <a
+      class="text-slate-600 hover:text-slate-900 transition-colors"
+      routerLink="/contact"
+      routerLinkActive="text-primary font-bold"
+    >Contacto</a>
+  </nav>
+</header>

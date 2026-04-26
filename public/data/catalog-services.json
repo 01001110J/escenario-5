@@ -1,0 +1,116 @@
+[
+  {
+    "id": "catalog-master-ciberseguridad",
+    "title": "Master en Ciberseguridad",
+    "category": "Programacion",
+    "shortDescription": "Defiende infraestructura critica con practicas modernas de seguridad.",
+    "longDescription": "Programa intensivo para construir, auditar y proteger sistemas distribuidos. Incluye deteccion de vulnerabilidades, hardening y respuesta ante incidentes con enfoque aplicado.",
+    "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.9,
+    "reviews": 152,
+    "priceUsd": 1400,
+    "duration": "14 semanas",
+    "level": "Avanzado",
+    "features": [
+      "Laboratorios guiados",
+      "Pentesting basico y avanzado",
+      "Blue team y respuesta a incidentes",
+      "Proyecto final aplicado"
+    ]
+  },
+  {
+    "id": "catalog-generative-ai-negocios",
+    "title": "Generative AI para Negocios",
+    "category": "IA",
+    "shortDescription": "Implementa IA generativa en procesos reales de negocio.",
+    "longDescription": "Curso practico para integrar modelos generativos en marketing, operaciones y producto. Cubre diseno de prompts, evaluacion de resultados y despliegue responsable.",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.8,
+    "reviews": 201,
+    "priceUsd": 1190,
+    "duration": "10 semanas",
+    "level": "Intermedio",
+    "features": [
+      "Framework de adopcion IA",
+      "Casos reales por industria",
+      "Metricas de impacto",
+      "Checklist de gobernanza"
+    ]
+  },
+  {
+    "id": "catalog-ux-ui-advanced",
+    "title": "UX/UI Advanced Systems",
+    "category": "Diseno",
+    "shortDescription": "Diseña experiencias escalables y accesibles con sistemas de diseno.",
+    "longDescription": "Especializacion para equipos de producto que necesitan consistencia y calidad. Incluye design tokens, accesibilidad y validacion con usuarios.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.7,
+    "reviews": 133,
+    "priceUsd": 980,
+    "duration": "9 semanas",
+    "level": "Intermedio",
+    "features": [
+      "Sistemas de diseno",
+      "Accesibilidad WCAG",
+      "Research y testeo",
+      "Handoff a desarrollo"
+    ]
+  },
+  {
+    "id": "catalog-big-data-strategy",
+    "title": "Big Data Strategy",
+    "category": "Data Science",
+    "shortDescription": "Convierte datos en decisiones de alto impacto.",
+    "longDescription": "Ruta formativa para entender pipelines de datos, analitica avanzada y visualizacion ejecutiva para toma de decisiones en entornos complejos.",
+    "image": "https://images.unsplash.com/photo-1551281044-8b0c4f0f0b7e?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.9,
+    "reviews": 117,
+    "priceUsd": 1270,
+    "duration": "11 semanas",
+    "level": "Avanzado",
+    "features": [
+      "Arquitectura de datos",
+      "Modelos analiticos",
+      "Dashboards ejecutivos",
+      "Roadmap data-driven"
+    ]
+  },
+  {
+    "id": "catalog-arquitectura-microservicios",
+    "title": "Arquitectura de Microservicios",
+    "category": "Programacion",
+    "shortDescription": "Construye plataformas resilientes y escalables en la nube.",
+    "longDescription": "Formacion para arquitectos y developers que requieren sistemas desacoplados. Incluye observabilidad, mensajeria y patrones de resiliencia.",
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.8,
+    "reviews": 89,
+    "priceUsd": 1350,
+    "duration": "12 semanas",
+    "level": "Avanzado",
+    "features": [
+      "DDD aplicado",
+      "Observabilidad end-to-end",
+      "CI/CD",
+      "Escalado horizontal"
+    ]
+  },
+  {
+    "id": "catalog-growth-hacking",
+    "title": "Growth Hacking Digital",
+    "category": "Marketing",
+    "shortDescription": "Impulsa crecimiento sostenible con experimentos y datos.",
+    "longDescription": "Programa para equipos de growth y producto que buscan aumentar adquisicion y retencion mediante metodologias de experimentacion continua.",
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+    "rating": 4.6,
+    "reviews": 73,
+    "priceUsd": 760,
+    "duration": "7 semanas",
+    "level": "Inicial",
+    "features": [
+      "Diseño de experimentos",
+      "Analítica de embudos",
+      "Retención y activación",
+      "Plan de crecimiento"
+    ]
+  }
+]
